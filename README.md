@@ -1,5 +1,4 @@
 
-ChatGPT said:
 # GeoSense — Traffic & Environmental Impact: Geo-Intelligence Dashboard
 
 > **GeoSense** converts real-time mobility into environmental intelligence.  
@@ -79,6 +78,12 @@ GeoSense is a prototype (hackathon-ready) web app that helps citizens and city p
 (Include architecture diagram image: `docs/architecture.png`)
 
 ---
+## 📸 UI Screenshots
+
+<img width="1921" height="1973" alt="1" src="https://github.com/user-attachments/assets/73a6ec0d-9dc8-4d57-b419-836f76d16d46" />
+<img width="1921" height="3669" alt="screencapture-localhost-8080-analytics-2025-12-02-16_16_06" src="https://github.com/user-attachments/assets/7a5551ff-96f7-4cb0-865a-57af033905c1" />
+<img width="940" height="408" alt="image" src="https://github.com/user-attachments/assets/161ec80d-cee7-46bd-b0ce-78ffd756abad" />
+
 
 ## Getting Started (Local)
 
