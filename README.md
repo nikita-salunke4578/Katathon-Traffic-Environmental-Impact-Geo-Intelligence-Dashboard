@@ -224,26 +224,6 @@ Scalability: move to cloud (GCP/AWS) and split microservices for ingestion, mode
 
 Security: keep API keys server-side, use HTTPS, rotate keys.
 
-Contributors
-Team GeoSense
-
-pun27023 Lubdha Chaudhari— Frontend & UI/UX
-
-2920 Nirwani Adhau — Backend & Integrations
-
-27019 Nikita Salunke — ML & Analytics
-
-2957 Sanika Pawar — Reports & Testing
-
-2956 Sneha Khatave — DevOps & Deployment
-
-(Add real names / UIDs / Katalyst emails here for submission.)
-
-Useful Links
-Project repo: https://github.com/your-username/geosense (replace)
-
-Demo video: https://drive.google.com/... (replace)
-
 Architecture diagram: docs/architecture.png (add if available)
 
 License
